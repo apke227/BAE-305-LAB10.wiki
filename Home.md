@@ -23,8 +23,18 @@ Figure 3 depicts the mole moving to yet another random position.
 
 ### Assembly Procedures
 
+Figure 4 shows the display layout of the 'Mole Mover" Game.
+
+![_figure 4_](https://github.com/apke227/BAE-305-LAB10/blob/master/Design%20Screen.png)
+
+In order to assemble the "Mole Mover" application, a button user interface, sensors, images, and layouts had to be implemented into the designer component of the App Inventor software. The application required the upload of 9 images of cartoon moles and 9 images of a blank white screen, arranged in a 3x3 matrix, as well as a user operated button to the viewer. 
 
 
+Figure 5 depicts the programming blocks of the "Mole Mover" application.
+
+![_figure 5_](https://github.com/apke227/BAE-305-LAB10/blob/master/Blocks%20Screen.png)
+
+To command the physical functioning of the application, programming blocks for each component uploaded to the design board had to be connected effectively and efficiently. To achieve the effect of 
 
 ### Test Equipment
 
