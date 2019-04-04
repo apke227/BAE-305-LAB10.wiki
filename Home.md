@@ -49,3 +49,4 @@ The result of the variation and addition of blocks was an indication of how well
 
 ### Discussion
 
+Overall, the most challenging task of this lab was both coming up with an idea for an application as well as discovering how to put the logical puzzle pieces in order so the program was executed as intended. The original idea constructed was to mimic the "Whack-A-Mole" game exactly, however, with the difficulty in calibrating and utilizing the timer function in the desired way, the "Mole Mover" application was much more attainable and feasible within the time provided. Implementing the random number generator allowed the mole to move to randomly assigned button positions rather than a set sequence and made the game more entertaining and engaging. Overall, the application functions to it's described parameters and caters to the audience it was designed to. 
