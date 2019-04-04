@@ -41,10 +41,11 @@ To command the physical functioning of the application, programming blocks for e
 
 ### Test Procedure
 
-
+In order to test the validity of the code to drive the application, the android emulator was used. After each addition to the program block, the application was run through the emulator to troubleshoot the appearance of the mole. When the program did not function after the addition of another block, the scope of the application was reconsidered. This process was repeated until the application functioned as desired.
 
 ### Test Results
 
+The result of the variation and addition of blocks was an indication of how well the application was working. If the addition of a block did not produce the desired effect of a cartoon mole image, then the indication was to re-examine the if loop mentioned in the assembly procedures section. The eventual result of these repeated tests was the application functioning as desired. In order to trouble shoot some of the difficulties, the random number generator function was examined, as well as the initial button states. 
 
 ### Discussion
 
