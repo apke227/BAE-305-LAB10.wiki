@@ -11,7 +11,7 @@ The idea decided upon was an android game based on the popular arcade game "Wack
 * Android Emulator
 
 An Android Emulator was used to view the constructed application as if it were on an android device. 
-![ figure 1 depicts a the app functioning on the android emulator](https://github.com/apke227/BAE-305-LAB10/blob/master/Mole%20Emulator%201.png)
+![figure 1 depicts a the app functioning on the android emulator](https://github.com/apke227/BAE-305-LAB10/blob/master/Mole%20Emulator%201.png)
 
 ![figure 2 depicts the random moving of the mole from one position to another](https://github.com/apke227/BAE-305-LAB10/blob/master/Mole%20Emulator%202.png)
 
