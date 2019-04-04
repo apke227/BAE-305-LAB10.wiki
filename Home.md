@@ -27,14 +27,14 @@ Figure 4 shows the display layout of the 'Mole Mover" Game.
 
 ![_figure 4_](https://github.com/apke227/BAE-305-LAB10/blob/master/Design%20Screen.png)
 
-In order to assemble the "Mole Mover" application, a button user interface, sensors, images, and layouts had to be implemented into the designer component of the App Inventor software. The application required the upload of 9 images of cartoon moles and 9 images of a blank white screen, arranged in a 3x3 matrix, as well as a user operated button to the viewer. 
+In order to assemble the "Mole Mover" application, a button user interface, sensors, images, and layouts had to be implemented into the designer component of the App Inventor software. The application required the upload of 9 images of cartoon moles and 9 images of a blank white screen, arranged in a 3x3 matrix with each matrix position assigned to a button, as well as a user operated button to the viewer. 
 
 
 Figure 5 depicts the programming blocks of the "Mole Mover" application.
 
 ![_figure 5_](https://github.com/apke227/BAE-305-LAB10/blob/master/Blocks%20Screen.png)
 
-To command the physical functioning of the application, programming blocks for each component uploaded to the design board had to be connected effectively and efficiently. To achieve the effect of 
+To command the physical functioning of the application, programming blocks for each component uploaded to the design board had to be connected effectively and efficiently. To achieve the movement effect of the mole, a cartoon image of a mole was placed at each spot along the 3x3 matrix accompanied by an image of a blank white screen. Each button in the matrix was initially set with the image of the blank white screen. When the android emulator initializes, or when the user operated button labeled "Mole Mover" is pressed, the code will call the "random mole" function. This function is an if loop that utilizes a random number generator, generating a random number between 1 and 9 (one for each spot on the image matrix) and with each press of the button or each initialization of the emulator, the loop changes one position on the matrix from the initialized blank white screen to an image of a cartoon mole. This process is repeated for each press of the user operated button as well as each re-initialization of the application.
 
 ### Test Equipment
 
